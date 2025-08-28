@@ -25,7 +25,8 @@
 
 
 body {
-    background: linear-gradient(to bottom right, #ff7e5f, #feb47b, #86a8e7, #91eae4);
+    /*background: linear-gradient(to bottom right, #ff7e5f, #feb47b, #86a8e7, #91eae4);*/
+    background: linear-gradient(to bottom right, #4343F7, #6EA5FF, #AD86E7, #C091EA);
 }
 
 h1{
@@ -71,57 +72,45 @@ height 0.15s ease-in-out, width 0.15s ease-in-out;
 }
 
 #micro-session:hover{
-    --c1: #CCE6CC;
-    --c2: #83D6A5;
-    --c3: #43F773;
-    --c4: #62A871;
-    height: 65px;
-    width: 95px;
+    --c1: #DFEDD8;
+    --c2: #A9EB86;
+    --c3: #64E87E;
+    --c4: #06D4A7;
 }
 
 #mini-session:hover{
-    --c1: #DCE6CC;
-    --c2: #B6D683;
-    --c3: #C1F743;
-    --c4: #91A862;
-    height: 65px;
-    width: 95px;
+    --c1: #E7EDD8;
+    --c2: #D0EB86;
+    --c3: #DDE864;
+    --c4: #A4D406;
 }
 
 #normal-session:hover{
-    --c1: #E6E5CC;
-    --c2: #D6D583;
-    --c3: #F7F743;
-    --c4: #A8A462;
-    height: 65px;
-    width: 95px;
+    --c1: #ECEDD8;
+    --c2: #EBEB86;
+    --c3: #E8D964;
+    --c4: #D4B506;
 }
 
 #average-session:hover{
-    --c1: #E6DFCC;
-    --c2: #D6C483;
-    --c3: #F7C743;
-    --c4: #A89862;
-    height: 65px;
-    width: 95px;
+    --c1: #EDE7D8;
+    --c2: #EBCD73;
+    --c3: #E8BE64;
+    --c4: #D4A106;
 }
 
 #long-session:hover{
-    --c1: #E6D9CC;
-    --c2: #D6AE83;
-    --c3: #F79A43;
-    --c4: #A88462;
-    height: 65px;
-    width: 95px;
+    --c1: #EDE2D8;
+    --c2: #EBAD73;
+    --c3: #E8A464;
+    --c4: #D47E06;
 }
 
 #extraLong-session:hover{
-    --c1: #E6D3CC;
-    --c2: #D69983;
-    --c3: #F76443;
-    --c4: #A87162;
-    height: 65px;
-    width: 95px;
+    --c1: #EDDAD8;
+    --c2: #EB9173;
+    --c3: #E88564;
+    --c4: #D43606;
 }
 
 
