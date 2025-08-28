@@ -1,0 +1,53 @@
+<html lang="en">
+    <head>
+        <title>Work Timer</title>
+        <link rel="stylesheet" href="style.css">
+        <script src="main.js" defer></script>
+    </head>
+    <body>
+
+    <div class="container">
+        <div class="timer">
+            <h1>TIMER</h1>
+
+            <div class="button-container">
+                <button class="button" id="micro-session">5 min</button>
+                <button class="button" id="mini-session">10 min</button>
+                <button class="button" id="normal-session">15 min</button>
+                <button class="button" id="average-session">20 min</button>
+                <button class="button" id="long-session">30 min</button>
+                <button class="button" id="extraLong-session">60 min</button>
+            </div>
+
+            <div id="micro-timer" class="timer-display" data-duration="5.00">
+                5:00
+            </div>
+
+            <div id="mini-timer" class="timer-display" data-duration="10.00">
+                10:00
+            </div>
+
+            <div id="normal-timer" class="timer-display" data-duration="15.00">
+                15:00
+            </div>
+
+            <div id="average-timer" class="timer-display" data-duration="20.00">
+                20:00
+            </div>
+
+            <div id="long-timer" class="timer-display" data-duration="30.00">
+                30:00
+            </div>
+
+            <div id="extraLong-timer" class="timer-display" data-duration="60.00">
+                60:00
+            </div>
+
+            <div id="buttons">
+                <button id="start">START</button>
+                <button id="stop">STOP</button>
+            </div>
+        </div>
+    </div>
+    </body>
+</html>
